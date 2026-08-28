@@ -8,7 +8,10 @@ cask "enaga-companion" do
   homepage "https://github.com/Ziadabdelsalam/homebrew-enaga"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :catalina"
+  # The symbol form, not ">= :catalina" - Homebrew 6 deprecated the string
+  # comparison and warns on every load of the tap. A bare symbol already means
+  # "this version or newer".
+  depends_on macos: :catalina
 
   app "Enaga Companion.app"
 

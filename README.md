@@ -10,8 +10,13 @@ Space. Apple Silicon, macOS 10.15+.
 
 ```sh
 brew tap ziadabdelsalam/enaga
+brew trust --cask ziadabdelsalam/enaga/enaga-companion
 brew install --cask ziadabdelsalam/enaga/enaga-companion
 ```
+
+Homebrew 6 will not load a cask from a third-party tap until you trust it, so
+the middle line is not optional — without it the install stops at *"Refusing to
+load cask … from untrusted tap"*.
 
 The app is ad-hoc signed rather than notarised, so macOS blocks the **first**
 launch. Approve it once in System Settings → Privacy & Security ("Open Anyway",
