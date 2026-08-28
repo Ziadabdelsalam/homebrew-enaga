@@ -1,7 +1,7 @@
 # homebrew-enaga
 
-The Homebrew tap for [Enaga](https://github.com/Ziadabdelsalam/homebrew-enaga) — it carries the
-casks and hosts the release tarballs.
+The Homebrew tap for Enaga. It carries the casks and hosts the release
+tarballs; the product source lives elsewhere and is private.
 
 ## Enaga Companion
 
