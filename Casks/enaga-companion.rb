@@ -1,6 +1,6 @@
 cask "enaga-companion" do
   version "0.1.0"
-  sha256 "460165b67a2d71a1c01401499bf81056dfcd5be76fa3b9912bea2e4da45929ef"
+  sha256 "9086a47b6f5249d074a5ad855bf6cba9db9c9a08bbe57d862eee53e1d067ce26"
 
   url "https://github.com/Ziadabdelsalam/homebrew-enaga/releases/download/companion-v#{version}/EnagaCompanion-#{version}-arm64.tar.gz"
   name "Enaga Companion"
